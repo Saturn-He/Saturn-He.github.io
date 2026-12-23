@@ -1,6 +1,29 @@
 {
   "journal": [
     {
+      "id": "shi2026sadbm",
+      "status": "accepted",
+      "title": "SADBM: Structure-Aware Diffusion Bridge Model for SAR-to-Optical Image Translation",
+      "authorRoles": {
+        "corresponding": [
+          3
+        ]
+      },
+      "venue": "IEEE Transactions on Image Processing",
+      "venueShort": "IEEE TIP",
+      "year": 2026,
+      "badge": "IEEE TIP · Accepted",
+      "image": "images/papers/SADBM.jpg",
+      "note": "SAR-to-Optical Translation",
+      "links": [
+        {
+          "name": "Project",
+          "url": "https://github.com/AproZC/SADBM"
+        }
+      ],
+      "referenceKey": "shi2026sadbm"
+    },
+    {
       "id": "he2025dogan",
       "title": "DOGAN: DINO-Based Optical-Prior-Driven GAN for SAR-to-Optical Image Translation",
       "authorRoles": {
@@ -162,29 +185,6 @@
         }
       ],
       "referenceKey": "he2026colors2o"
-    },
-    {
-      "id": "shi2026sadbm",
-      "status": "review",
-      "title": "SADBM: Structure-Aware Diffusion Bridge Model for SAR-to-Optical Image Translation",
-      "authorRoles": {
-        "corresponding": [
-          3
-        ]
-      },
-      "venue": "Under review",
-      "venueShort": "Under Review",
-      "year": 2026,
-      "badge": "Under Review",
-      "image": "images/papers/SADBM.jpg",
-      "note": "SAR-to-Optical Translation",
-      "links": [
-        {
-          "name": "Project",
-          "url": "https://github.com/AproZC/SADBM"
-        }
-      ],
-      "referenceKey": "shi2026sadbm"
     }
   ],
   "patent": []

@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026.12",
+    "emoji": "🎉",
+    "content": "Our paper [**SADBM**](https://github.com/AproZC/SADBM) was accepted by **IEEE TIP**.",
+    "content_zh": "我们的论文 [**SADBM**](https://github.com/AproZC/SADBM) 被 **IEEE TIP** 接收。"
+  },
+  {
     "date": "2026.11",
     "emoji": "💻",
     "content": "Code for [**DOGAN**](https://github.com/Saturn-He/DOGAN) is now available on GitHub.",

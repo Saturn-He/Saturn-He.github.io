@@ -36,7 +36,7 @@
       {% endfor %}
     </div>
     {% endif %}
-    <div class="pub-venue"><em>{{ pub.venue }}</em>, {{ pub.year }}</div>
+    <div class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.status == "accepted" %}<span class="lang-en">, accepted</span><span class="lang-zh">，已接收</span>{% else %}, {{ pub.year }}{% endif %}</div>
     <div class="pub-footer">
       <div class="pub-details">
         {% assign detail_started = false %}

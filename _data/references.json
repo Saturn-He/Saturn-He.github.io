@@ -330,7 +330,7 @@
   },
   "shi2026sadbm": {
     "id": "shi2026sadbm",
-    "type": "manuscript",
+    "type": "article-journal",
     "title": "Structure-Aware Diffusion Bridge Model for SAR-to-Optical Image Translation",
     "author": [
       {
@@ -362,14 +362,8 @@
         "family": "Li"
       }
     ],
-    "note": "Manuscript under review",
-    "URL": "https://github.com/AproZC/SADBM",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    }
+    "container-title": "IEEE Transactions on Image Processing",
+    "status": "in press",
+    "URL": "https://github.com/AproZC/SADBM"
   }
 }
