@@ -365,5 +365,38 @@
     "container-title": "IEEE Transactions on Image Processing",
     "status": "in press",
     "URL": "https://github.com/AproZC/SADBM"
+  },
+  "zhang2026ptsdet": {
+    "id": "zhang2026ptsdet",
+    "type": "article-journal",
+    "title": "PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness",
+    "author": [
+      {
+        "given": "Ping",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiaogang",
+        "family": "Yu"
+      },
+      {
+        "given": "Hao",
+        "family": "Shi"
+      },
+      {
+        "given": "Jingfei",
+        "family": "He"
+      },
+      {
+        "given": "Liang",
+        "family": "Chen"
+      },
+      {
+        "given": "Wei",
+        "family": "Li"
+      }
+    ],
+    "container-title": "IEEE Transactions on Aerospace and Electronic Systems",
+    "status": "in press"
   }
 }

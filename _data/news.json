@@ -6,6 +6,12 @@
     "content_zh": "我们的论文 [**SADBM**](https://github.com/AproZC/SADBM) 被 **IEEE TIP** 接收。"
   },
   {
+    "date": "2026.12",
+    "emoji": "📄",
+    "content": "Our paper **PTS-Det** on SAR aircraft detection was accepted by **IEEE TAES**.",
+    "content_zh": "合作论文 **PTS-Det**（SAR 飞机检测）被 **IEEE TAES** 接收。"
+  },
+  {
     "date": "2026.11",
     "emoji": "💻",
     "content": "Code for [**DOGAN**](https://github.com/Saturn-He/DOGAN) is now available on GitHub.",

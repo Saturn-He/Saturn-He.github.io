@@ -52,6 +52,24 @@
       "referenceKey": "he2025dogan"
     },
     {
+      "id": "zhang2026ptsdet",
+      "layout": "compact",
+      "status": "accepted",
+      "title": "PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness",
+      "authorRoles": {
+        "corresponding": [
+          2,
+          3
+        ]
+      },
+      "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+      "venueShort": "IEEE TAES",
+      "badge": "IEEE TAES · Accepted",
+      "note": "SAR Aircraft Detection",
+      "links": [],
+      "referenceKey": "zhang2026ptsdet"
+    },
+    {
       "id": "chen2026despeckling",
       "layout": "compact",
       "title": "Self-Supervised Despeckling Based Solely on SAR Intensity Images: A General Strategy",

@@ -106,5 +106,17 @@
       "apa": "Shi, H., Chen, Y., He, J., Yang, J., Xu, B., Chen, L., & Li, W. (in press). Structure-Aware Diffusion Bridge Model for SAR-to-Optical Image Translation. IEEE Transactions on Image Processing. https://github.com/AproZC/SADBM",
       "gb-t-7714": "[1] SHI H, CHEN Y, HE J, et al. Structure-Aware Diffusion Bridge Model for SAR-to-Optical Image Translation[J]. IEEE Transactions on Image Processing, to be published."
     }
+  },
+  "zhang2026ptsdet": {
+    "key": "zhang2026ptsdet",
+    "title": "PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness",
+    "formats": {
+      "bibtex": "@article{zhang2026ptsdet,\n\tauthor = {Zhang, Ping and Yu, Xiaogang and Shi, Hao and He, Jingfei and Chen, Liang and Li, Wei},\n\ttitle = {{PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness}},\n\tjournal = {IEEE Transactions on Aerospace and Electronic Systems},\n\tnote = {to be published},\n}",
+      "ris": "TY  - JOUR\nAU  - Zhang, Ping\nAU  - Yu, Xiaogang\nAU  - Shi, Hao\nAU  - He, Jingfei\nAU  - Chen, Liang\nAU  - Li, Wei\nID  - zhang2026ptsdet\nT2  - IEEE Transactions on Aerospace and Electronic Systems\nN1  - Accepted for publication\nTI  - PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness\nER  -",
+      "csl-json": "{\n  \"id\": \"zhang2026ptsdet\",\n  \"type\": \"article-journal\",\n  \"title\": \"PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness\",\n  \"author\": [\n    {\n      \"given\": \"Ping\",\n      \"family\": \"Zhang\"\n    },\n    {\n      \"given\": \"Xiaogang\",\n      \"family\": \"Yu\"\n    },\n    {\n      \"given\": \"Hao\",\n      \"family\": \"Shi\"\n    },\n    {\n      \"given\": \"Jingfei\",\n      \"family\": \"He\"\n    },\n    {\n      \"given\": \"Liang\",\n      \"family\": \"Chen\"\n    },\n    {\n      \"given\": \"Wei\",\n      \"family\": \"Li\"\n    }\n  ],\n  \"container-title\": \"IEEE Transactions on Aerospace and Electronic Systems\",\n  \"status\": \"in press\"\n}",
+      "ieee": "[1] P. Zhang, X. Yu, H. Shi, J. He, L. Chen, and W. Li, “PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness,” IEEE Transactions on Aerospace and Electronic Systems, to be published.",
+      "apa": "Zhang, P., Yu, X., Shi, H., He, J., Chen, L., & Li, W. (in press). PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness. IEEE Transactions on Aerospace and Electronic Systems.",
+      "gb-t-7714": "[1] ZHANG P, YU X, SHI H, et al. PTS-Det: Physics-Guided SAR Aircraft Detection with Target–Background Discrimination and Target Completeness[J]. IEEE Transactions on Aerospace and Electronic Systems, to be published."
+    }
   }
 }
